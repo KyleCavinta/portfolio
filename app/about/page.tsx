@@ -28,7 +28,7 @@ export default function AboutPage() {
               <div className="space-y-6">
                 <p className="text-base md:text-lg leading-relaxed" style={{ color: 'var(--text-secondary)' }}>
                   Hey, I'm Michael Anthony Cavinta, 
-                  I'm a full-stack developer, UI/UX designer, and front-end web developer. 
+                  I'm a software developer, UI/UX designer, and front-end web developer. 
                   A tech enthusiast, I love creating innovative solutions and projects 
                   inspired by what I learn, and I'm always eager to learn more about new 
                   technologies and creative coding.

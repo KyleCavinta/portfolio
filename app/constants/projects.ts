@@ -46,7 +46,7 @@ export const PROJECTS: Project[] = [
     image: '/projects/App_Promotion-QRCodeSystem.jpg',
     slug: 'qr-code-system',
     client: 'App Promotion',
-    role: 'Full-Stack Developer',
+    role: 'Software Developer',
     website: 'https://saw.scd.com.ph/sign-in',
     overview: 'A comprehensive QR code system designed for app promotion and user engagement. Built with modern web technologies for seamless integration and tracking.',
     challenge: 'Creating a scalable QR code generation and tracking system that handles high volume while maintaining fast response times.',

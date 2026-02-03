@@ -80,7 +80,7 @@ export default function HomePage() {
               className="text-base md:text-lg font-light"
               style={{ color: 'var(--text-secondary)' }}
             >
-              I am a full-stack developer
+              I am a software developer
             </p>
 
             <div
