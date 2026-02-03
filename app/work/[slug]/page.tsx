@@ -1,16 +1,14 @@
+'use client';
+
 import { motion } from 'framer-motion';
 import Link from 'next/link';
+import { use } from 'react';
 import AnimatedBackground from '../../components/AnimatedBackground';
 import { PROJECTS } from '@/app/constants/projects';
 
-export function generateStaticParams() {
-  return PROJECTS.map((project) => ({
-    slug: project.slug,
-  }));
-}
-
-export default function ProjectDetailPage({ params }: { params: { slug: string } }) {
-  const project = PROJECTS.find(p => p.slug === params.slug);
+export default function ProjectDetailPage({ params }: { params: Promise<{ slug: string }> }) {
+  const { slug } = use(params);
+  const project = PROJECTS.find(p => p.slug === slug);
 
   if (!project) {
     return (
