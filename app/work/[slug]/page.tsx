@@ -54,7 +54,7 @@ export default function ProjectDetailPage() {
           <h1 className="text-5xl md:text-7xl font-bold mb-6 uppercase tracking-tight">
             {project.title}
           </h1>
-          <div className="flex flex-wrap gap-8 text-sm text-gray-400">
+          <div className="flex flex-wrap gap-8 text-sm text-gray-400 mb-8">
             {project.year && (
               <div>
                 <div className="text-xs uppercase tracking-wider mb-1">Year</div>
@@ -74,6 +74,24 @@ export default function ProjectDetailPage() {
               </div>
             )}
           </div>
+          
+          {/* Visit Website Button */}
+          {project.website && (
+            <motion.a
+              href={project.website}
+              target="_blank"
+              rel="noopener noreferrer"
+              initial={{ opacity: 0, y: 10 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ delay: 0.3, duration: 0.5 }}
+              className="inline-flex items-center gap-2 px-6 py-3 bg-white/10 hover:bg-white/20 border border-white/20 hover:border-white/40 rounded-full transition-all duration-300 cursor-pointer backdrop-blur-sm"
+            >
+              <span className="font-medium">Visit Website</span>
+              <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+              </svg>
+            </motion.a>
+          )}
         </motion.div>
 
         {/* Hero Image */}
@@ -82,11 +100,13 @@ export default function ProjectDetailPage() {
             initial={{ opacity: 0, scale: 0.95 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.8, delay: 0.2 }}
-            className="mb-16 aspect-video bg-gradient-to-br from-purple-500/20 to-blue-500/20 rounded-2xl overflow-hidden"
+            className="mb-16 rounded-2xl overflow-hidden border border-white/10 shadow-2xl"
           >
-            <div className="w-full h-full flex items-center justify-center">
-              <p className="text-gray-400">Project Image</p>
-            </div>
+            <img 
+              src={project.image} 
+              alt={project.title}
+              className="w-full h-auto object-cover"
+            />
           </motion.div>
         )}
 

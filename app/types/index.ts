@@ -12,6 +12,7 @@ export interface Project {
   results?: string[];
   technologies?: string[];
   images?: string[];
+  website?: string;
 }
 
 export interface MenuItem {
