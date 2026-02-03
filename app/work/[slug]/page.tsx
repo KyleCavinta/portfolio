@@ -6,6 +6,12 @@ import Link from 'next/link';
 import AnimatedBackground from '../../components/AnimatedBackground';
 import { PROJECTS } from '@/app/constants/projects';
 
+export function generateStaticParams() {
+  return PROJECTS.map((project) => ({
+    slug: project.slug,
+  }));
+}
+
 export default function ProjectDetailPage() {
   const params = useParams();
   const project = PROJECTS.find(p => p.slug === params.slug);
