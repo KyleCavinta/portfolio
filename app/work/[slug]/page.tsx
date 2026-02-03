@@ -2,12 +2,13 @@
 
 import { motion } from 'framer-motion';
 import Link from 'next/link';
-import { use } from 'react';
+import { useParams } from 'next/navigation';
 import AnimatedBackground from '../../components/AnimatedBackground';
 import { PROJECTS } from '@/app/constants/projects';
 
-export default function ProjectDetailPage({ params }: { params: Promise<{ slug: string }> }) {
-  const { slug } = use(params);
+export default function ProjectDetailPage() {
+  const params = useParams();
+  const slug = params?.slug as string;
   const project = PROJECTS.find(p => p.slug === slug);
 
   if (!project) {
