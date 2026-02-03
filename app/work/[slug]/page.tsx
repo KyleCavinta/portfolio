@@ -1,6 +1,3 @@
-'use client';
-
-import { useParams } from 'next/navigation';
 import { motion } from 'framer-motion';
 import Link from 'next/link';
 import AnimatedBackground from '../../components/AnimatedBackground';
@@ -12,8 +9,7 @@ export function generateStaticParams() {
   }));
 }
 
-export default function ProjectDetailPage() {
-  const params = useParams();
+export default function ProjectDetailPage({ params }: { params: { slug: string } }) {
   const project = PROJECTS.find(p => p.slug === params.slug);
 
   if (!project) {
