@@ -4,12 +4,16 @@ import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 
 const techStack = [
-  'React',
-  'Next.js',
-  'Shopify',
-  'Node.js',
-  'MongoDB',
-  'UI/UX',
+  'React & Next.js',
+  'TypeScript',
+  'React Native',
+  'Node.js & NestJS',
+  'REST APIs',
+  'Redux Toolkit',
+  'Tailwind CSS',
+  'Ant Design',
+  'GraphQL',
+  'Git & CI/CD',
 ];
 
 export default function TechStackLoop() {
