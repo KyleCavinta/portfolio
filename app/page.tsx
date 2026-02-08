@@ -80,14 +80,14 @@ export default function HomePage() {
               className="text-base md:text-lg font-light"
               style={{ color: 'var(--text-secondary)' }}
             >
-              I am a software developer
+              Software Developer specializing in building scalable web and mobile applications
             </p>
 
             <div
               className="flex flex-wrap items-center justify-center gap-2 text-base md:text-lg"
               style={{ color: 'var(--text-secondary)' }}
             >
-              <span>specializing in</span>
+              <span>Expert in</span>
               <TechStackLoop />
             </div>
           </motion.div>

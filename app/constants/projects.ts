@@ -2,6 +2,38 @@ import { Project } from '@/app/types';
 
 export const PROJECTS: Project[] = [
   {
+    title: 'Versa Asset Management',
+    description: 'Internal Asset Management System',
+    year: '2023 - 2026',
+    image: '/projects/vam images/VAM.png',
+    slug: 'vam-system',
+    role: 'Software Developer',
+    // website: '',
+    overview: 'An internal asset management system for tracking and managing company/client equipment and logistics.',
+    challenge: 'Creating an integrated platform that manages complex asset inventory, equipment tracking, and provides real-time logistics capabilities.',
+    solution: 'Built a full-featured management system with dashboard analytics, e-commerce integration, helpdesk support, and comprehensive reporting tools using modern web technologies.',
+    technologies: ['React JS', 'Next.js', 'Ant Design', 'TypeScript', 'Redux Toolkit', 'Jest', 'Node.js', 'REST API'],
+    results: [
+      'Streamlined vendor management processes',
+      'Real-time asset tracking and monitoring',
+      'Integrated helpdesk and e-commerce modules',
+    ],
+    images: [
+      '/projects/vam images/vam-01.png',
+      '/projects/vam images/vam-02.png',
+      '/projects/vam images/vam-03.png',
+      '/projects/vam images/vam-04.png',
+      '/projects/vam images/vam-05.png',
+      '/projects/vam images/vam-06.png',
+      '/projects/vam images/vam-07.png',
+      '/projects/vam images/vam-08.png',
+      '/projects/vam images/vam-09.png',
+      '/projects/vam images/vam-10.png',
+      '/projects/vam images/vam-ecom.png',
+      '/projects/vam images/vam-helpdesk.png',
+    ],
+  },
+  {
     title: 'Shopify E-Commerce',
     description: 'Shopify E-Commerce',
     year: '2024',
